@@ -28,4 +28,5 @@ urlpatterns = [
     path("api/token/", TokenObtainPairView.as_view()),
     path("api/token/refresh/", TokenRefreshView.as_view()),
     path("api/auth/", include("users.urls")),
+    path("api/documents/", include("documents.urls")),
 ]
